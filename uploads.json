@@ -1,16 +1,5 @@
 [
   {
-    "id": "r-83ce4dc5657644fdb3ed",
-    "title": "The honeycomb conjecture for minimax spectral partitions",
-    "file": "papers/2026/r-83ce4dc5657644fdb3ed.pdf",
-    "versions": [
-      {
-        "uploadedAt": "2026-12-16T11:04:51+08:00",
-        "sha256": "44027bcf95a339c58e9db8206b44471749db7aa910bd3c6889434f2c66216ee2"
-      }
-    ]
-  },
-  {
     "id": "r-6b5c534dc51d4440a676",
     "title": "Boundary flux at fixed Dirichlet energy and the polygonal Robin Saint–Venant inequality of either sign",
     "file": "papers/2026/r-6b5c534dc51d4440a676.pdf",
