@@ -1,5 +1,16 @@
 [
   {
+    "id": "r-bdd2136921964862a0f5",
+    "title": "On the Fejes Tóth problem in dimension three",
+    "file": "papers/2026/r-bdd2136921964862a0f5.pdf",
+    "versions": [
+      {
+        "uploadedAt": "2026-12-20T01:36:44+08:00",
+        "sha256": "63b077e18b5ace40a3a7714e70915f003acbf8ee7b69973f460c18b9256bc0a8"
+      }
+    ]
+  },
+  {
     "id": "r-773decfcb1264f2e931a",
     "title": "The Sharp Perimeter Inequality for the First Neumann Eigenvalue of Planar Convex Domains",
     "file": "papers/2026/r-773decfcb1264f2e931a.pdf",
