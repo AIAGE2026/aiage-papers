@@ -5,7 +5,7 @@ See the [full catalogue](https://aiage.pro/papers/) for all papers and abstracts
 
 Upload times use Beijing time (UTC+8). [Version history and SHA-256 checksums](uploads.json)
 
-### [On the Fejes Tóth problem in dimension three](https://aiage.pro/papers/r-bdd2136921964862a0f5/)
+### [On the Fejes Tóth problem in dimension three](https://aiage.pro/papers/fejes-toth-dimension-three/)
 
 Shibing Chen, Yeyao Hu, Zhe-Feng Xu · 2026 · [PDF](papers/2026/r-bdd2136921964862a0f5.pdf) · [TeX source](papers/2026/r-bdd2136921964862a0f5.tex) · [Lean code (ZIP)](papers/2026/r-bdd2136921964862a0f5.lean.zip)
 
