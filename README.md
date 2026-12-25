@@ -9,6 +9,10 @@ Upload times use Beijing time (UTC+8). [Version history and SHA-256 checksums](u
 
 Shibing Chen, Yeyao Hu, Zhe-Feng Xu · 2026 · [PDF](papers/2026/r-bdd2136921964862a0f5.pdf) · [TeX source](papers/2026/r-bdd2136921964862a0f5.tex) · [Lean code (ZIP)](papers/2026/r-bdd2136921964862a0f5.lean.zip)
 
+We prove that the sum of the pairwise angles of N unoriented lines through the origin in ℝ³ is at most \(π/2\)⌊N²/3⌋. A quadratic inequality for each viewing direction gives the exact integer rounding after spherical averaging. Its proof uses intervals and the cyclic order of a planar projection. Equality forces all the lines into a plane and its normal. We classify the finite maximizers and show that the maximizing probability measures are exactly the mixtures of uniform orthogonal frames sharing one axis.
+
+[Paper text](https://aiage.pro/papers/r-bdd2136921964862a0f5/fejes-toth.txt)
+
 PDF uploaded 2026-12-20 01:36:44
 
 ### [The Sharp Perimeter Inequality for the First Neumann Eigenvalue of Planar Convex Domains](https://aiage.pro/papers/r-773decfcb1264f2e931a/)
