@@ -5,6 +5,12 @@ See the [full catalogue](https://aiage.pro/papers/) for all papers and abstracts
 
 Upload times use Beijing time (UTC+8). [Version history and SHA-256 checksums](uploads.json)
 
+### [Spherical Designs with \(t+1\)² Points](https://aiage.pro/papers/r-c4fce8bac6b74532b225/)
+
+Zhuo Cheng, Deyu Yu · 2026 · [PDF](papers/2026/r-c4fce8bac6b74532b225.pdf) · [TeX source](papers/2026/r-c4fce8bac6b74532b225.tex) · [Verification files (ZIP)](papers/2026/r-c4fce8bac6b74532b225.verification.zip)
+
+PDF uploaded 2026-12-26 15:40:45
+
 ### [On the Fejes Tóth problem in dimension three](https://aiage.pro/papers/fejes-toth-dimension-three/)
 
 Shibing Chen, Yeyao Hu, Zhe-Feng Xu · 2026 · [PDF](papers/2026/r-bdd2136921964862a0f5.pdf) · [TeX source](papers/2026/r-bdd2136921964862a0f5.tex) · [Lean code (ZIP)](papers/2026/r-bdd2136921964862a0f5.lean.zip)

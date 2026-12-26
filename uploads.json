@@ -1,5 +1,16 @@
 [
   {
+    "id": "r-c4fce8bac6b74532b225",
+    "title": "Spherical Designs with (t+1)² Points",
+    "file": "papers/2026/r-c4fce8bac6b74532b225.pdf",
+    "versions": [
+      {
+        "uploadedAt": "2026-12-26T15:40:45+08:00",
+        "sha256": "aeb131927109560e68e9c6b609fa2a7ebf8a70179a8cff269d1d04108b80495b"
+      }
+    ]
+  },
+  {
     "id": "r-bdd2136921964862a0f5",
     "title": "On the Fejes Tóth problem in dimension three",
     "file": "papers/2026/r-bdd2136921964862a0f5.pdf",
